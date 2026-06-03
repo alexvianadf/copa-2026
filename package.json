@@ -1,0 +1,33 @@
+{
+  "name": "copa-2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Copa do Mundo 2026 by Alex Viana",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "generate-icons": "node src/utils/generate-icons.js",
+    "build-pwa": "vite build && node src/utils/generate-icons.js"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^6.30.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "vite": "^8.0.12",
+    "vite-plugin-pwa": "^1.3.0",
+    "sharp": "^0.33.0"
+  }
+}

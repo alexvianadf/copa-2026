@@ -1,0 +1,2 @@
+rootProject.name = 'Copa2026'
+include ':app'

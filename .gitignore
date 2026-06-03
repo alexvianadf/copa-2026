@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.log
+.DS_Store
+Thumbs.db
+.env
+local.properties
+
+# Android builds
+android-tv/.gradle/
+android-tv/build/
+android-tv/app/build/
+android-tva/local.properties
+apk-celular/.gradle/
+apk-celular/build/
+apk-celular/app/build/
+apk-celular/local.properties

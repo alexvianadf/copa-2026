@@ -1,0 +1,18 @@
+{
+  "name": "Copa do Mundo 2026 by Alex Viana",
+  "short_name": "Copa 2026",
+  "description": "Copa do Mundo 2026 by Alex Viana — grupos, jogos, horários e classificação ao vivo",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1a1a2e",
+  "background_color": "#0f0f23",
+  "categories": ["sports", "news", "entertainment"],
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

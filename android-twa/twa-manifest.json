@@ -1,0 +1,24 @@
+{
+  "packageName": "com.copaproject.copa2026",
+  "host": "SEU-DOMINIO-AQUI",
+  "launcherName": "Copa 2026",
+  "display": "standalone",
+  "themeColor": "#1A1A2E",
+  "backgroundColor": "#0F0F23",
+  "navigationColor": "#1A1A2E",
+  "appVersionName": "1.0",
+  "appVersionCode": 1,
+  "enableNotifications": true,
+  "enableSiteSettings": true,
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "sha256Fingerprints": ["SUBSTITUA_PELO_FINGERPRINT_DO_SEU_KEYSTORE"],
+  "splashScreen": {
+    "backgroundColor": "#0F0F23",
+    "splashTransition": "fade"
+  }
+}
